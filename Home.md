@@ -9,6 +9,7 @@ Welcome to the M365FoundationsCISReport Wiki! This Wiki provides documentation a
 * [Export-M365SecurityAuditTable](Export-M365SecurityAuditTable)
 * [Get-AdminRoleUserLicense](Get-AdminRoleUserLicense)
 * [Get-MFAStatus](Get-MFAStatus)
+* [Grant-M365SecurityAuditConsent](Grant-M365SecurityAuditConsent)
 * [Invoke-M365SecurityAudit](Invoke-M365SecurityAudit)
 * [Remove-RowsWithEmptyCSVStatus](Remove-RowsWithEmptyCSVStatus)
 * [Sync-CISExcelAndCsvData](Sync-CISExcelAndCsvData)
