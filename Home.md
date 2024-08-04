@@ -11,6 +11,7 @@ Welcome to the M365FoundationsCISReport Wiki! This Wiki provides documentation a
 * [Get-MFAStatus](Get-MFAStatus)
 * [Grant-M365SecurityAuditConsent](Grant-M365SecurityAuditConsent)
 * [Invoke-M365SecurityAudit](Invoke-M365SecurityAudit)
+* [New-M365SecurityAuditAuthObject](New-M365SecurityAuditAuthObject)
 * [Remove-RowsWithEmptyCSVStatus](Remove-RowsWithEmptyCSVStatus)
 * [Sync-CISExcelAndCsvData](Sync-CISExcelAndCsvData)
 
